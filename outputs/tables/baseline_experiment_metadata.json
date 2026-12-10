@@ -1,0 +1,91 @@
+{
+  "dataset": "Pima Indians Diabetes Database",
+  "random_state": 42,
+  "test_size": 0.2,
+  "split": "stratified train_test_split",
+  "n_train": 614,
+  "n_test": 154,
+  "target": "Outcome",
+  "positive_class": 1,
+  "zero_as_missing": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "models": [
+    "Dummy (prior)",
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "SVM RBF",
+    "KNN",
+    "Gaussian Naive Bayes"
+  ],
+  "cv_protocol": "5-fold stratified CV on raw numerical representations only; preprocessing inside Pipeline",
+  "test_protocol": "fixed held-out test set evaluated for all representations; no test-driven tuning",
+  "manual_geometry_note": "Manual geometric rules were chosen using train visualizations with Outcome labels; precomputed geometric features are evaluated on held-out test only, not CV.",
+  "representations": {
+    "Raw numerical": {
+      "n_features": 8,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Raw + missing flags": {
+      "n_features": 13,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Quantile Core": {
+      "n_features": 23,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Quantile Extended": {
+      "n_features": 28,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Median Core": {
+      "n_features": 16,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Median Extended": {
+      "n_features": 21,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Decision Stump Core": {
+      "n_features": 16,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Decision Stump Extended": {
+      "n_features": 21,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Manual Threshold Core": {
+      "n_features": 16,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Manual Threshold Extended": {
+      "n_features": 21,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Manual Geometric Core": {
+      "n_features": 42,
+      "train_rows": 614,
+      "test_rows": 154
+    },
+    "Manual Geometric Extended": {
+      "n_features": 47,
+      "train_rows": 614,
+      "test_rows": 154
+    }
+  }
+}

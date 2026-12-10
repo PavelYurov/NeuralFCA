@@ -1,0 +1,11 @@
+representation,n_attributes,train_mean_active,train_min_active,train_max_active,test_mean_active,constant_train_columns,duplicate_train_columns
+Quantile Core,23,8.0,8,8,8.0,0,0
+Quantile Extended,28,8.815960912052118,8,12,8.980519480519481,0,0
+Median Core,16,7.184039087947883,4,8,7.01948051948052,0,0
+Median Extended,21,8.0,8,8,8.0,0,0
+Decision Stump Core,16,7.184039087947883,4,8,7.01948051948052,0,0
+Decision Stump Extended,21,8.0,8,8,8.0,0,0
+Manual Threshold Core,16,7.184039087947883,4,8,7.01948051948052,0,0
+Manual Threshold Extended,21,8.0,8,8,8.0,0,0
+Manual Geometric Core,42,14.286644951140065,6,17,13.792207792207792,0,0
+Manual Geometric Extended,47,15.102605863192183,10,17,14.772727272727273,0,0

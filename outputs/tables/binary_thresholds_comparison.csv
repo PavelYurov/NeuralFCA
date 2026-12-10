@@ -1,0 +1,9 @@
+,median,decision_stump,manual_or_median,manual_override
+Pregnancies,3.0,6.5,3.0,False
+Glucose,117.0,154.5,117.0,False
+BloodPressure,72.0,61.5,72.0,False
+SkinThickness,29.0,28.5,29.0,False
+Insulin,125.0,113.0,125.0,False
+BMI,32.4,29.65000057220459,32.4,False
+DiabetesPedigreeFunction,0.3825,0.5275000035762787,0.3825,False
+Age,29.0,27.5,29.0,False

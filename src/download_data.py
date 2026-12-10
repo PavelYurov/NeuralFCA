@@ -2,7 +2,7 @@
 from pathlib import Path
 from src.data import download_pima
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "raw" / "pima_indians_diabetes.csv"
 
 if __name__ == "__main__":

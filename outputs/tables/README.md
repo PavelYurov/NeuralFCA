@@ -1,1 +1,1 @@
-Таблицы EDA и метрик экспериментов.
+Tables of EDA and Experiments
