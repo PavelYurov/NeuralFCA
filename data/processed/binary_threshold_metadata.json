@@ -1,0 +1,32 @@
+{
+  "dataset": "Pima Indians Diabetes Database",
+  "random_state": 42,
+  "test_size": 0.2,
+  "split": "stratified",
+  "core_missing_encoding": "missing value activates neither low nor high",
+  "extended_missing_encoding": "low/high plus explicit missing indicator",
+  "median_thresholds": {
+    "Pregnancies": 3.0,
+    "Glucose": 117.0,
+    "BloodPressure": 72.0,
+    "SkinThickness": 29.0,
+    "Insulin": 125.0,
+    "BMI": 32.4,
+    "DiabetesPedigreeFunction": 0.3825,
+    "Age": 29.0
+  },
+  "decision_stump_thresholds": {
+    "Pregnancies": 6.5,
+    "Glucose": 154.5,
+    "BloodPressure": 61.5,
+    "SkinThickness": 28.5,
+    "Insulin": 113.0,
+    "BMI": 29.65000057220459,
+    "DiabetesPedigreeFunction": 0.5275000035762787,
+    "Age": 27.5
+  },
+  "manual_thresholds_overrides": {},
+  "manual_composite_rules": [],
+  "thresholds_fit_on": "train only",
+  "supervised_method": "DecisionTreeClassifier(criterion='entropy', max_depth=1, min_samples_leaf=0.10)"
+}

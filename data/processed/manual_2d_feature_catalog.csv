@@ -1,0 +1,38 @@
+attribute_name,rule,feature_x,feature_y,region,rule_description
+preg_glucose__glucose_below_parabola,preg_glucose,Pregnancies,Glucose,glucose_below_parabola,"Pregnancies × Glucose: downward parabola, vertex (7,130), through (0,100)."
+preg_glucose__glucose_above_parabola,preg_glucose,Pregnancies,Glucose,glucose_above_parabola,"Pregnancies × Glucose: downward parabola, vertex (7,130), through (0,100)."
+preg_skin__inside_quarter_ellipse,preg_skin,Pregnancies,SkinThickness,inside_quarter_ellipse,"Pregnancies × SkinThickness: quarter ellipse (rx=2.5, ry=25) plus line through (8,0),(6,40)."
+preg_skin__outside_ellipse_below_line,preg_skin,Pregnancies,SkinThickness,outside_ellipse_below_line,"Pregnancies × SkinThickness: quarter ellipse (rx=2.5, ry=25) plus line through (8,0),(6,40)."
+preg_skin__above_line,preg_skin,Pregnancies,SkinThickness,above_line,"Pregnancies × SkinThickness: quarter ellipse (rx=2.5, ry=25) plus line through (8,0),(6,40)."
+preg_insulin__insulin_below_80,preg_insulin,Pregnancies,Insulin,insulin_below_80,Pregnancies × Insulin: horizontal split at Insulin=80.
+preg_insulin__insulin_at_least_80,preg_insulin,Pregnancies,Insulin,insulin_at_least_80,Pregnancies × Insulin: horizontal split at Insulin=80.
+preg_bmi__inside_low_preg_low_bmi_box,preg_bmi,Pregnancies,BMI,inside_low_preg_low_bmi_box,Pregnancies × BMI: low-low rectangle Pregnancies<2.5 and BMI<30.
+preg_bmi__outside_box,preg_bmi,Pregnancies,BMI,outside_box,Pregnancies × BMI: low-low rectangle Pregnancies<2.5 and BMI<30.
+glucose_bp__below_both_lines,glucose_bp,Glucose,BloodPressure,below_both_lines,Glucose × BloodPressure: two line boundaries; central band marked mixed.
+glucose_bp__between_lines_mixed,glucose_bp,Glucose,BloodPressure,between_lines_mixed,Glucose × BloodPressure: two line boundaries; central band marked mixed.
+glucose_bp__above_both_lines,glucose_bp,Glucose,BloodPressure,above_both_lines,Glucose × BloodPressure: two line boundaries; central band marked mixed.
+glucose_skin__glucose_below_130,glucose_skin,Glucose,SkinThickness,glucose_below_130,Glucose × SkinThickness: vertical split at Glucose=130; attribute depends on Glucose only.
+glucose_skin__glucose_at_least_130,glucose_skin,Glucose,SkinThickness,glucose_at_least_130,Glucose × SkinThickness: vertical split at Glucose=130; attribute depends on Glucose only.
+glucose_bmi__bmi_below_line,glucose_bmi,Glucose,BMI,bmi_below_line,"Glucose × BMI: line through (160,24),(110,47)."
+glucose_bmi__bmi_above_line,glucose_bmi,Glucose,BMI,bmi_above_line,"Glucose × BMI: line through (160,24),(110,47)."
+glucose_dpf__dpf_near_zero_side,glucose_dpf,Glucose,DiabetesPedigreeFunction,dpf_near_zero_side,"Glucose × DPF: piecewise line through (78,1.35),(140,0.5),(160,0)."
+glucose_dpf__dpf_above_boundary,glucose_dpf,Glucose,DiabetesPedigreeFunction,dpf_above_boundary,"Glucose × DPF: piecewise line through (78,1.35),(140,0.5),(160,0)."
+glucose_age__low_glucose_young_box,glucose_age,Glucose,Age,low_glucose_young_box,Glucose × Age: low-glucose/young box; glucose>160 region; remaining region marked mixed.
+glucose_age__glucose_above_160,glucose_age,Glucose,Age,glucose_above_160,Glucose × Age: low-glucose/young box; glucose>160 region; remaining region marked mixed.
+glucose_age__other_mixed_region,glucose_age,Glucose,Age,other_mixed_region,Glucose × Age: low-glucose/young box; glucose>160 region; remaining region marked mixed.
+bp_skin__inside_low_bp_low_skin_box,bp_skin,BloodPressure,SkinThickness,inside_low_bp_low_skin_box,BloodPressure × SkinThickness: low-low box BP<65 and SkinThickness<30.
+bp_skin__outside_box,bp_skin,BloodPressure,SkinThickness,outside_box,BloodPressure × SkinThickness: low-low box BP<65 and SkinThickness<30.
+bp_insulin__insulin_below_line,bp_insulin,BloodPressure,Insulin,insulin_below_line,"BloodPressure × Insulin: line through (100,0),(60,200)."
+bp_insulin__insulin_above_line,bp_insulin,BloodPressure,Insulin,insulin_above_line,"BloodPressure × Insulin: line through (100,0),(60,200)."
+bp_bmi__high_bp_high_bmi_region,bp_bmi,BloodPressure,BMI,high_bp_high_bmi_region,BloodPressure × BMI: high-high region BP>65 and BMI>30.
+bp_bmi__other_region,bp_bmi,BloodPressure,BMI,other_region,BloodPressure × BMI: high-high region BP>65 and BMI>30.
+skin_bmi__bmi_below_line,skin_bmi,SkinThickness,BMI,bmi_below_line,"SkinThickness × BMI: line through (30,25),(20,40)."
+skin_bmi__bmi_above_line,skin_bmi,SkinThickness,BMI,bmi_above_line,"SkinThickness × BMI: line through (30,25),(20,40)."
+skin_dpf__inside_low_skin_low_dpf_box,skin_dpf,SkinThickness,DiabetesPedigreeFunction,inside_low_skin_low_dpf_box,SkinThickness × DPF: low-low box SkinThickness<35 and DPF<0.6.
+skin_dpf__outside_box,skin_dpf,SkinThickness,DiabetesPedigreeFunction,outside_box,SkinThickness × DPF: low-low box SkinThickness<35 and DPF<0.6.
+skin_age__age_below_30,skin_age,SkinThickness,Age,age_below_30,SkinThickness × Age: horizontal split Age=30; attribute depends on Age only.
+skin_age__age_at_least_30,skin_age,SkinThickness,Age,age_at_least_30,SkinThickness × Age: horizontal split Age=30; attribute depends on Age only.
+dpf_age__age_below_line,dpf_age,DiabetesPedigreeFunction,Age,age_below_line,"DPF × Age: line through (1,20),(0,50)."
+dpf_age__age_above_line,dpf_age,DiabetesPedigreeFunction,Age,age_above_line,"DPF × Age: line through (1,20),(0,50)."
+insulin_global__insulin_below_150,insulin_global,Insulin,,insulin_below_150,Standalone Insulin threshold at 150.
+insulin_global__insulin_at_least_150,insulin_global,Insulin,,insulin_at_least_150,Standalone Insulin threshold at 150.

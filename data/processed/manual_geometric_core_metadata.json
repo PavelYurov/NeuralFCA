@@ -1,0 +1,38 @@
+{
+  "source_notebook": "03_binary_threshold_experiments_v7, cell 25",
+  "method": "Manual Geometric Core",
+  "n_core_attributes": 42,
+  "n_neural_fca_attributes": 13,
+  "prototype_rules": [
+    "preg_glucose",
+    "preg_skin",
+    "preg_insulin",
+    "preg_bmi",
+    "glucose_bp"
+  ],
+  "prototype_columns": [
+    "preg_glucose__below_both",
+    "preg_glucose__between",
+    "preg_glucose__above_both",
+    "preg_skin__inside_ellipse",
+    "preg_skin__outside_ellipse_below_line",
+    "preg_skin__outside_ellipse_above_line",
+    "preg_insulin__I_lt_80",
+    "preg_insulin__I_ge_80",
+    "preg_bmi__inside_rectangle",
+    "preg_bmi__outside_rectangle",
+    "glucose_bp__below_both",
+    "glucose_bp__between",
+    "glucose_bp__above_both"
+  ],
+  "zero_as_missing": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "target_in_context": false,
+  "boundaries_refit_inside_cv": false,
+  "note": "The same fixed geometric rules are applied to all Train folds and the held-out Test set. Outcome is never a formal-context attribute."
+}

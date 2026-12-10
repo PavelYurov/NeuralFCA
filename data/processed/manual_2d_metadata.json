@@ -1,0 +1,96 @@
+{
+  "dataset": "Pima Indians Diabetes",
+  "random_state": 42,
+  "test_size": 0.2,
+  "split": "stratified",
+  "core_attributes": 42,
+  "extended_attributes": 47,
+  "rules": {
+    "preg_glucose": [
+      "below_both",
+      "between",
+      "above_both"
+    ],
+    "preg_skin": [
+      "inside_ellipse",
+      "outside_ellipse_below_line",
+      "outside_ellipse_above_line"
+    ],
+    "preg_insulin": [
+      "I_lt_80",
+      "I_ge_80"
+    ],
+    "preg_bmi": [
+      "inside_rectangle",
+      "outside_rectangle"
+    ],
+    "glucose_bp": [
+      "below_both",
+      "between",
+      "above_both"
+    ],
+    "glucose_skin": [
+      "G_lt_100",
+      "G_100_130",
+      "G_ge_130"
+    ],
+    "glucose_bmi": [
+      "below_both",
+      "between",
+      "above_both"
+    ],
+    "glucose_dpf": [
+      "below_both",
+      "between",
+      "above_both"
+    ],
+    "glucose_age": [
+      "low_glucose_young_rectangle",
+      "above_diagonal",
+      "mixed"
+    ],
+    "bp_skin": [
+      "inside_rectangle",
+      "outside_rectangle"
+    ],
+    "bp_insulin": [
+      "below_or_on_line",
+      "above_line"
+    ],
+    "bp_bmi": [
+      "outside_rectangle",
+      "inside_rectangle"
+    ],
+    "skin_bmi": [
+      "below_or_on_line",
+      "above_line"
+    ],
+    "skin_dpf": [
+      "inside_rectangle",
+      "outside_rectangle"
+    ],
+    "skin_age": [
+      "age_lt_30",
+      "age_ge_30"
+    ],
+    "dpf_age": [
+      "below_both",
+      "between",
+      "above_both"
+    ],
+    "insulin_global": [
+      "I_lt_150",
+      "I_ge_150"
+    ]
+  },
+  "missing_values": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "outcome_in_context": false,
+  "train_objects": 614,
+  "test_objects": 154
+}
