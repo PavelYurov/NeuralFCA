@@ -1,0 +1,23 @@
+{
+  "config_key": "HYBRID_AND_OR_Lmax750_LowVariance_N5",
+  "model_fingerprint": "e22762b58a44a533801449b57ecfe6be60737a91635c349827ca45aab835c1be",
+  "training_protocol": "FIXED_100",
+  "epochs": 100,
+  "weighted_loss": false,
+  "seed": 42,
+  "n_parameters": 72,
+  "training_seconds": 6.398376400000416,
+  "model_protocol": {
+    "variant": "V1_conditional_full",
+    "edge_init": "conditional_ratio",
+    "use_output_mask": false,
+    "activation": "ReLU",
+    "dropout": 0.05,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "threshold": 0.5
+  },
+  "note": "Trained on all 614 Train objects; no Test data used in fitting or concept selection."
+}

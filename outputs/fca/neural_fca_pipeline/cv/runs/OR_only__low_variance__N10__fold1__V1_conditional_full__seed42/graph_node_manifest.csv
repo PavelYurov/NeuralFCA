@@ -1,0 +1,11 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR_only__low_variance__N10__OR,OR,1,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",True
+OR_only__low_variance__N10__OR,OR,4,0,61,0.1491442542787286,1,[],"[""preg_insulin__I_lt_80""]",True
+OR_only__low_variance__N10__OR,OR,6,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",True
+OR_only__low_variance__N10__OR,OR,25,0,148,0.36185819070904646,1,[],"[""glucose_bp__below_both""]",True
+OR_only__low_variance__N10__OR,OR,7,1,87,0.21271393643031786,2,"[1, 6]",[],True
+OR_only__low_variance__N10__OR,OR,8,1,90,0.2200488997555012,2,"[1, 4]",[],True
+OR_only__low_variance__N10__OR,OR,29,1,161,0.39364303178484106,2,"[4, 25]",[],True
+OR_only__low_variance__N10__OR,OR,33,1,166,0.4058679706601467,2,"[1, 25]",[],True
+OR_only__low_variance__N10__OR,OR,16,2,126,0.3080684596577017,3,"[7, 8]",[],True
+OR_only__low_variance__N10__OR,OR,39,2,177,0.43276283618581907,3,"[8, 29, 33]",[],True

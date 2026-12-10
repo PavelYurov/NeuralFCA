@@ -1,0 +1,99 @@
+﻿strategy,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+B_delta_top25,1,0,1,0.025,1,[],"[""preg_insulin__I_lt_80""]",False
+B_delta_top25,2,0,4,0.1,1,[],"[""preg_skin__inside_ellipse""]",False
+B_delta_top25,3,0,5,0.125,1,[],"[""preg_skin__outside_ellipse_above_line""]",False
+B_delta_top25,6,0,6,0.15,1,[],"[""glucose_bp__above_both""]",True
+B_delta_top25,14,0,11,0.275,1,[],"[""preg_glucose__between""]",True
+B_delta_top25,36,0,16,0.4,1,[],"[""preg_insulin__I_ge_80""]",True
+B_delta_top25,4,1,5,0.125,2,"[1, 2]",[],False
+B_delta_top25,5,1,6,0.15,2,"[1, 3]",[],False
+B_delta_top25,7,1,7,0.175,2,"[1, 6]",[],False
+B_delta_top25,8,1,9,0.225,2,[2],"[""preg_bmi__inside_rectangle""]",False
+B_delta_top25,9,1,9,0.225,2,"[2, 3]",[],False
+B_delta_top25,12,1,10,0.25,2,[6],"[""preg_glucose__above_both""]",False
+B_delta_top25,13,1,10,0.25,2,"[2, 6]",[],False
+B_delta_top25,15,1,11,0.275,2,"[3, 6]",[],False
+B_delta_top25,18,1,12,0.3,2,"[1, 14]",[],False
+B_delta_top25,23,1,14,0.35,2,[2],"[""glucose_bp__below_both""]",True
+B_delta_top25,27,1,15,0.375,2,"[2, 14]",[],False
+B_delta_top25,31,1,16,0.4,2,"[3, 14]",[],True
+B_delta_top25,40,1,17,0.425,2,"[6, 14]",[],True
+B_delta_top25,41,1,17,0.425,2,"[1, 36]",[],False
+B_delta_top25,46,1,18,0.45,2,"[2, 36]",[],False
+B_delta_top25,47,1,18,0.45,2,[1],"[""preg_skin__outside_ellipse_below_line""]",True
+B_delta_top25,55,1,20,0.5,2,[1],"[""glucose_bp__between""]",True
+B_delta_top25,82,1,22,0.55,2,"[14, 36]",[],True
+B_delta_top25,10,2,10,0.25,3,"[4, 8]",[],False
+B_delta_top25,11,2,10,0.25,3,"[4, 5, 9]",[],False
+B_delta_top25,16,2,11,0.275,3,"[7, 12]",[],False
+B_delta_top25,17,2,11,0.275,3,"[4, 7, 13]",[],False
+B_delta_top25,19,2,12,0.3,3,"[12, 15]",[],False
+B_delta_top25,20,2,12,0.3,3,"[5, 7, 15]",[],False
+B_delta_top25,22,2,14,0.35,3,"[8, 9]",[],False
+B_delta_top25,24,2,14,0.35,3,"[12, 13]",[],False
+B_delta_top25,26,2,15,0.375,3,"[4, 23]",[],False
+B_delta_top25,28,2,15,0.375,3,"[8, 13]",[],False
+B_delta_top25,29,2,15,0.375,3,"[9, 13, 15]",[],False
+B_delta_top25,32,2,16,0.4,3,"[4, 18, 27]",[],False
+B_delta_top25,37,2,17,0.425,3,"[8, 23]",[],False
+B_delta_top25,44,2,18,0.45,3,"[8, 27]",[],False
+B_delta_top25,48,2,19,0.475,3,[4],"[""preg_glucose__below_both""]",True
+B_delta_top25,53,2,19,0.475,3,"[4, 41, 46]",[],False
+B_delta_top25,58,2,20,0.5,3,"[13, 23]",[],True
+B_delta_top25,64,2,21,0.525,3,"[5, 55]",[],False
+B_delta_top25,70,2,21,0.525,3,"[13, 27, 40]",[],False
+B_delta_top25,72,2,21,0.525,3,"[18, 47]",[],False
+B_delta_top25,77,2,22,0.55,3,"[18, 55]",[],False
+B_delta_top25,79,2,22,0.55,3,"[15, 31, 40]",[],True
+B_delta_top25,84,2,22,0.55,3,"[23, 46]",[],False
+B_delta_top25,93,2,23,0.575,3,"[23, 27]",[],True
+B_delta_top25,98,2,23,0.575,3,"[18, 41, 82]",[],False
+B_delta_top25,100,2,23,0.575,3,"[5, 47]",[],True
+B_delta_top25,107,2,24,0.6,3,"[4, 55]",[],False
+B_delta_top25,21,3,13,0.325,4,"[16, 19, 20]",[],False
+B_delta_top25,25,3,15,0.375,4,"[10, 11, 22]",[],False
+B_delta_top25,30,3,15,0.375,4,"[16, 17, 24]",[],False
+B_delta_top25,33,3,16,0.4,4,"[19, 24, 29]",[],False
+B_delta_top25,34,3,16,0.4,4,"[10, 17, 28]",[],False
+B_delta_top25,35,3,16,0.4,4,"[11, 17, 20, 29]",[],False
+B_delta_top25,43,3,18,0.45,4,"[10, 26, 37]",[],False
+B_delta_top25,50,3,19,0.475,4,"[10, 32, 44]",[],False
+B_delta_top25,51,3,19,0.475,4,"[24, 28]",[],False
+B_delta_top25,56,3,20,0.5,4,"[22, 28, 29]",[],True
+B_delta_top25,62,3,21,0.525,4,"[10, 48]",[],False
+B_delta_top25,63,3,21,0.525,4,"[26, 48]",[],False
+B_delta_top25,75,3,22,0.55,4,"[11, 48]",[],False
+B_delta_top25,101,3,23,0.575,4,"[26, 53, 84]",[],False
+B_delta_top25,108,3,24,0.6,4,"[37, 44, 93]",[],False
+B_delta_top25,109,3,24,0.6,4,"[26, 32, 93]",[],False
+B_delta_top25,122,3,25,0.625,4,"[11, 64, 107]",[],False
+B_delta_top25,125,3,25,0.625,4,"[17, 48]",[],True
+B_delta_top25,146,3,26,0.65,4,"[10, 107]",[],False
+B_delta_top25,149,3,26,0.65,4,"[16, 55]",[],True
+B_delta_top25,223,3,29,0.725,4,"[58, 70, 93]",[],True
+B_delta_top25,232,3,29,0.725,4,"[72, 77]",[],True
+B_delta_top25,261,3,30,0.75,4,"[77, 98]",[],True
+B_delta_top25,39,4,17,0.425,5,"[21, 30, 33, 35]",[],False
+B_delta_top25,57,4,20,0.5,5,"[30, 34, 51]",[],False
+B_delta_top25,66,4,21,0.525,5,"[33, 51, 56]",[],False
+B_delta_top25,67,4,21,0.525,5,"[25, 34, 35, 56]",[],False
+B_delta_top25,90,4,23,0.575,5,"[43, 62, 63]",[],False
+B_delta_top25,104,4,24,0.6,5,"[25, 62, 75]",[],False
+B_delta_top25,123,4,25,0.625,5,"[43, 50, 108, 109]",[],False
+B_delta_top25,165,4,27,0.675,5,"[25, 122, 146]",[],False
+B_delta_top25,169,4,27,0.675,5,"[34, 62, 125]",[],False
+B_delta_top25,172,4,27,0.675,5,"[21, 64, 149]",[],False
+B_delta_top25,190,4,28,0.7,5,"[35, 75, 125]",[],False
+B_delta_top25,194,4,28,0.7,5,"[63, 101]",[],True
+B_delta_top25,250,4,30,0.75,5,"[30, 107, 149]",[],False
+B_delta_top25,285,4,31,0.775,5,[21],"[""preg_bmi__outside_rectangle""]",True
+B_delta_top25,78,5,22,0.55,6,"[39, 57, 66, 67]",[],False
+B_delta_top25,215,5,29,0.725,6,"[39, 190]",[],False
+B_delta_top25,244,5,30,0.75,6,"[90, 123]",[],True
+B_delta_top25,245,5,30,0.75,6,"[67, 104, 169, 190]",[],False
+B_delta_top25,280,5,31,0.775,6,"[39, 122, 172, 250]",[],False
+B_delta_top25,300,5,32,0.8,6,"[104, 165]",[],True
+B_delta_top25,306,5,32,0.8,6,"[57, 146, 250]",[],False
+B_delta_top25,275,6,31,0.775,7,"[78, 215, 245]",[],False
+B_delta_top25,332,6,33,0.825,7,"[78, 165, 280, 306]",[],False
+B_delta_top25,443,7,38,0.95,8,"[275, 300, 332]",[],True

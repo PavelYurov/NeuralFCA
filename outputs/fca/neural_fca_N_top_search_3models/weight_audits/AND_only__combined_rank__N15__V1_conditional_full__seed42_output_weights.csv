@@ -1,0 +1,16 @@
+﻿output_position,branch,concept_id,extent_size_discovery,n_class0_in_extent,n_class1_in_extent,initial_output_weight_class0,initial_output_weight_class1,intent_attributes_json,weight_initial_class0,weight_initial_class1,effective_initial_class0,effective_initial_class1,weight_final_class0,weight_final_class1,effective_final_class0,effective_final_class1,mask_applied
+0,AND,15,10,3,7,0.3,0.7,"[""preg_glucose__above_both"", ""preg_bmi__outside_rectangle""]",0.3,0.7,0.3,0.7,-0.20202404,1.2018183,-0.20202404,1.2018183,False
+1,AND,28,6,2,4,0.3333333333333333,0.6666666666666666,"[""preg_glucose__above_both"", ""preg_bmi__outside_rectangle"", ""glucose_bp__above_both""]",0.33333334,0.6666667,0.33333334,0.6666667,0.103311114,0.8964665,0.103311114,0.8964665,False
+2,AND,19,9,8,1,0.8888888888888888,0.1111111111111111,"[""preg_bmi__inside_rectangle""]",0.8888889,0.11111111,0.8888889,0.11111111,0.97467864,0.025078196,0.97467864,0.025078196,False
+3,AND,14,11,3,8,0.2727272727272727,0.7272727272727273,"[""preg_glucose__between""]",0.27272728,0.72727275,0.27272728,0.72727275,0.23491165,0.7649107,0.23491165,0.7649107,False
+4,AND,3,19,14,5,0.7368421052631579,0.2631578947368421,"[""preg_glucose__below_both""]",0.7368421,0.2631579,0.7368421,0.2631579,0.7367273,0.2631005,0.7367273,0.2631005,False
+5,AND,8,14,10,4,0.7142857142857143,0.2857142857142857,"[""glucose_bp__below_both""]",0.71428573,0.2857143,0.71428573,0.2857143,0.721497,0.27833146,0.721497,0.27833146,False
+6,AND,40,5,1,4,0.2,0.8,"[""preg_skin__outside_ellipse_above_line"", ""preg_bmi__outside_rectangle""]",0.2,0.8,0.2,0.8,0.15238185,0.8473592,0.15238185,0.8473592,False
+7,AND,36,6,6,0,1.0,0.0,"[""preg_glucose__below_both"", ""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]",1.0,0.0,1.0,0.0,0.9112653,0.08849406,0.9112653,0.08849406,False
+8,AND,2,20,8,12,0.4,0.6,"[""glucose_bp__between""]",0.4,0.6,0.4,0.6,0.3998852,0.5998852,0.3998852,0.5998852,False
+9,AND,16,9,2,7,0.2222222222222222,0.7777777777777778,"[""preg_glucose__between"", ""preg_bmi__outside_rectangle""]",0.22222222,0.7777778,0.22222222,0.7777778,0.24714817,0.75267017,0.24714817,0.75267017,False
+10,AND,27,7,7,0,1.0,0.0,"[""preg_glucose__below_both"", ""preg_bmi__inside_rectangle""]",1.0,0.0,1.0,0.0,1.0238527,-0.024081295,1.0238527,-0.024081295,False
+11,AND,34,6,4,2,0.6666666666666666,0.3333333333333333,"[""preg_glucose__below_both"", ""preg_bmi__outside_rectangle"", ""glucose_bp__below_both""]",0.6666667,0.33333334,0.6666667,0.33333334,0.64595366,0.35387453,0.64595366,0.35387453,False
+12,AND,21,8,6,2,0.75,0.25,"[""preg_insulin__I_ge_80"", ""glucose_bp__below_both""]",0.75,0.25,0.75,0.25,0.6036253,0.39617732,0.6036253,0.39617732,False
+13,AND,12,12,10,2,0.8333333333333334,0.16666666666666666,"[""preg_glucose__below_both"", ""glucose_bp__below_both""]",0.8333333,0.16666667,0.8333333,0.16666667,0.75342554,0.24629359,0.75342554,0.24629359,False
+14,AND,18,9,4,5,0.4444444444444444,0.5555555555555556,"[""preg_skin__outside_ellipse_below_line"", ""preg_bmi__outside_rectangle"", ""glucose_bp__between""]",0.44444445,0.5555556,0.44444445,0.5555556,0.49902725,0.50074446,0.49902725,0.50074446,False

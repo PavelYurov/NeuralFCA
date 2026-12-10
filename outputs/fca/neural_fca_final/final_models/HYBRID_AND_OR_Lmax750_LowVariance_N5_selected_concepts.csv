@@ -1,0 +1,11 @@
+﻿config_key,branch,rank,concept_id,extent_size,intent_size,intent_attributes_json
+HYBRID_AND_OR_Lmax750_LowVariance_N5,AND,1,60,64,2,"[""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,AND,2,70,52,3,"[""preg_glucose__below_both"", ""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,AND,3,82,43,2,"[""preg_skin__inside_ellipse"", ""glucose_bp__below_both""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,AND,4,88,39,3,"[""preg_skin__inside_ellipse"", ""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,AND,5,104,32,3,"[""preg_glucose__below_both"", ""preg_skin__inside_ellipse"", ""glucose_bp__below_both""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,OR,1,7,111,1,"[""preg_bmi__inside_rectangle""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,OR,2,1,65,1,"[""preg_skin__inside_ellipse""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,OR,3,4,89,1,"[""preg_insulin__I_lt_80""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,OR,4,9,130,2,"[""preg_skin__inside_ellipse"", ""preg_insulin__I_lt_80""]"
+HYBRID_AND_OR_Lmax750_LowVariance_N5,OR,5,8,123,2,"[""preg_skin__inside_ellipse"", ""preg_bmi__inside_rectangle""]"

@@ -1,0 +1,11 @@
+﻿run_id,feature_mode,n_features,n_unique_feature_columns_on_selection,n_exact_duplicate_pairs_on_selection,n_duplicate_columns_beyond_unique_on_selection,n_never_active_on_selection,n_always_active_on_selection,n_very_rare_le_5pct_on_selection,n_almost_always_ge_95pct_on_selection,n_unique_object_activation_patterns_on_selection,mean_active_features_per_selection_object,median_active_features_per_selection_object,selection_objects_with_no_active_features,selection_objects_with_all_features_active,min_feature_activation_rate_on_selection,median_feature_activation_rate_on_selection,max_feature_activation_rate_on_selection,n_pairwise_redundant_pairs_jaccard_or_phi_ge_0_90
+A_all_nontrivial,concept,66,62,4,4,1,0,12,0,50,11.226480836236934,10.0,0,0,0.0,0.11149825783972125,0.8153310104529616,15
+B_delta_top25,concept,25,25,0,0,0,0,0,0,40,7.411149825783972,7.0,0,0,0.10801393728222997,0.27526132404181186,0.8153310104529616,3
+C1_BLees_top25,concept,25,24,1,1,0,0,1,0,40,6.160278745644599,6.0,0,0,0.04529616724738676,0.17421602787456447,0.8153310104529616,2
+C2_BLeeJ_top25,concept,25,25,0,0,0,0,1,0,48,6.651567944250871,6.0,0,0,0.04529616724738676,0.2508710801393728,0.8153310104529616,2
+D_Lift_top25,concept,25,24,1,1,0,0,0,0,39,5.494773519163763,4.0,11,0,0.08013937282229965,0.156794425087108,0.8153310104529616,3
+E1_variance_high_top25,concept,25,24,1,1,0,0,0,0,40,7.184668989547038,6.0,5,0,0.08710801393728224,0.27526132404181186,0.8153310104529616,6
+E2_variance_low_top25,concept,25,25,0,0,0,0,0,0,39,4.871080139372823,4.0,1,0,0.08013937282229965,0.156794425087108,0.4912891986062718,2
+F_combined_rank_top25,concept,25,25,0,0,0,0,0,0,42,6.310104529616725,6.0,0,0,0.08013937282229965,0.17421602787456447,0.8153310104529616,2
+G_round_robin_top25,concept,25,24,1,1,0,0,0,0,48,6.641114982578397,6.0,0,0,0.08013937282229965,0.16376306620209058,0.8153310104529616,4
+H_raw_13_binary_baseline,raw_binary,13,13,0,0,0,0,0,0,62,4.2125435540069684,5.0,0,0,0.11149825783972125,0.34146341463414637,0.8153310104529616,1

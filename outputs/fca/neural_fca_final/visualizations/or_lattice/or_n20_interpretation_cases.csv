@@ -1,0 +1,5 @@
+﻿case,source_row_index,test_position,Outcome_true,Outcome_predicted,P(Outcome=1),all_five_measurements_observed
+TP,13,21,1,1,0.5884374380111694,True
+TN,672,1,0,0,0.16851906478405,True
+FP,700,2,0,1,0.5884374380111694,True
+FN,722,86,1,0,0.2258504033088684,True

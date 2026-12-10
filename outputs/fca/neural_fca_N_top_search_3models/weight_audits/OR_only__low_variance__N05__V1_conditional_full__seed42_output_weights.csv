@@ -1,0 +1,6 @@
+﻿output_position,branch,concept_id,extent_size_discovery,n_class0_in_extent,n_class1_in_extent,initial_output_weight_class0,initial_output_weight_class1,intent_attributes_json,weight_initial_class0,weight_initial_class1,effective_initial_class0,effective_initial_class1,weight_final_class0,weight_final_class1,effective_final_class0,effective_final_class1,mask_applied
+0,OR,4,5,5,0,1.0,0.0,"[""preg_skin__inside_ellipse"", ""preg_insulin__I_lt_80""]",1.0,0.0,1.0,0.0,1.3688378,-0.36893535,1.3688378,-0.36893535,False
+1,OR,10,10,9,1,0.9,0.1,"[""preg_skin__inside_ellipse"", ""preg_insulin__I_lt_80"", ""preg_bmi__inside_rectangle""]",0.9,0.1,0.9,0.1,1.204599,-0.20470531,1.204599,-0.20470531,False
+2,OR,8,9,8,1,0.8888888888888888,0.1111111111111111,"[""preg_skin__inside_ellipse"", ""preg_bmi__inside_rectangle""]",0.8888889,0.11111111,0.8888889,0.11111111,1.194912,-0.1950201,1.194912,-0.1950201,False
+3,OR,3,5,1,4,0.2,0.8,"[""preg_skin__outside_ellipse_above_line""]",0.2,0.8,0.2,0.8,0.19996996,0.79987985,0.19996996,0.79987985,False
+4,OR,31,16,4,12,0.25,0.75,"[""preg_glucose__between"", ""preg_skin__outside_ellipse_above_line""]",0.25,0.75,0.25,0.75,0.24996996,0.74993986,0.24996996,0.74993986,False

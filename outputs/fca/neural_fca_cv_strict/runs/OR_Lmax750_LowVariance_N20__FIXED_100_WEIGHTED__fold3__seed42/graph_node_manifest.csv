@@ -1,0 +1,22 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR_Lmax750_LowVariance_N20__OR,OR,1,0,43,0.1048780487804878,1,[],"[""preg_skin__inside_ellipse""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,3,0,53,0.12926829268292683,1,[],"[""glucose_bp__above_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,5,0,60,0.14634146341463414,1,[],"[""preg_insulin__I_lt_80""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,7,0,72,0.17560975609756097,1,[],"[""preg_bmi__inside_rectangle""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,41,0,154,0.375609756097561,1,[],"[""glucose_bp__below_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,76,0,199,0.4853658536585366,1,[],"[""preg_glucose__below_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,8,1,80,0.1951219512195122,2,"[1, 7]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,11,1,86,0.2097560975609756,2,"[1, 5]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,51,1,165,0.4024390243902439,2,"[1, 41]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,53,1,166,0.40487804878048783,2,"[5, 41]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,87,1,211,0.5146341463414634,2,"[5, 76]",[],False
+OR_Lmax750_LowVariance_N20__OR,OR,94,1,217,0.5292682926829269,2,"[1, 76]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,100,1,221,0.5390243902439025,2,"[41, 76]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,122,1,230,0.5609756097560976,2,"[7, 76]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,19,2,116,0.28292682926829266,3,"[8, 11]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,59,2,175,0.4268292682926829,3,"[11, 51, 53]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,64,2,185,0.45121951219512196,3,"[8, 51]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,115,2,229,0.5585365853658537,3,"[53, 87, 100]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,119,2,230,0.5609756097560976,3,"[51, 94, 100]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,136,2,236,0.5756097560975609,3,"[8, 94, 122]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,71,3,194,0.47317073170731705,4,"[19, 59, 64]",[],True

@@ -1,0 +1,237 @@
+{
+  "fingerprint": "65e8841993efa032a2bff356c903a5aa85783fdb5a657fdb547d535ab9b05b12",
+  "dataset_sha256": "123ce738f394095a201da0f65c5e174cdcb19cdf5ec1535aee65e2b0e1e2aae2",
+  "train_data_fingerprint": "9ad56e8ff031ed2b619401063d09c4f501d97c087b9445a4df0968b232bd5d48",
+  "neural_models": {
+    "AND_CombinedRank_N25": "099a1bab4db8681a22b93b8f593ed6dd516fb0b528fde367ee12a3fe63d561e6",
+    "HYBRID_AND_OR_Lmax750_LowVariance_N5": "e22762b58a44a533801449b57ecfe6be60737a91635c349827ca45aab835c1be",
+    "OR_Lmax750_LowVariance_N20": "ab7be6137ee3383fcdcc055d2d25961969b168cc6f5b101029e95682860d8ba8"
+  },
+  "baseline_models": [
+    "DecisionTree",
+    "Dummy_most_frequent",
+    "GaussianNB",
+    "KNN_5",
+    "LogisticRegression",
+    "RandomForest",
+    "SVM_RBF"
+  ],
+  "baseline_estimator_params": {
+    "Dummy_most_frequent": {
+      "classifier": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "most_frequent"
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": false
+      }
+    },
+    "LogisticRegression": {
+      "classifier": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 2000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": true
+      }
+    },
+    "DecisionTree": {
+      "classifier": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": false
+      }
+    },
+    "RandomForest": {
+      "classifier": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": false
+      }
+    },
+    "SVM_RBF": {
+      "classifier": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": true,
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": true
+      }
+    },
+    "KNN_5": {
+      "classifier": {
+        "algorithm": "auto",
+        "leaf_size": 30,
+        "metric": "minkowski",
+        "metric_params": null,
+        "n_jobs": null,
+        "n_neighbors": 5,
+        "p": 2,
+        "weights": "uniform"
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": true
+      }
+    },
+    "GaussianNB": {
+      "classifier": {
+        "priors": null,
+        "var_smoothing": 1e-09
+      },
+      "preprocessing": {
+        "median_imputation_by_feature": true,
+        "zero_as_missing_columns": [
+          "Glucose",
+          "BloodPressure",
+          "SkinThickness",
+          "Insulin",
+          "BMI"
+        ],
+        "scaled_after_imputation": false
+      }
+    }
+  },
+  "baseline_preprocessing": {
+    "input_features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "zero_as_missing_columns": [
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI"
+    ],
+    "imputation": "SimpleImputer(strategy=median) fitted inside each outer-train pipeline; missing_values=0 only for ZERO_AS_MISSING columns; missing_values=NaN for remaining columns",
+    "scaling": [
+      "LogisticRegression",
+      "SVM_RBF",
+      "KNN_5"
+    ]
+  },
+  "baseline_protocol": {
+    "Dummy_most_frequent": "DummyClassifier(strategy=most_frequent)",
+    "LogisticRegression": "LogisticRegression(max_iter=2000, C=1.0, lbfgs)",
+    "DecisionTree": "DecisionTreeClassifier(default tree settings)",
+    "RandomForest": "RandomForestClassifier(n_estimators=100, max_features=sqrt, random_state=42)",
+    "SVM_RBF": "SVC(RBF, C=1.0, gamma=scale, probability=True)",
+    "KNN_5": "KNeighborsClassifier(n_neighbors=5)",
+    "GaussianNB": "GaussianNB(default settings)"
+  },
+  "threshold": 0.5,
+  "note": "All pre-registered finalist models evaluated once; no tuning on Test. Test was previously inspected in Notebook 04."
+}

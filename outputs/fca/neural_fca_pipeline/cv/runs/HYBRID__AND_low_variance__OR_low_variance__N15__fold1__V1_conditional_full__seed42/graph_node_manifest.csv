@@ -1,0 +1,51 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,2,0,193,0.4718826405867971,1,[],"[""preg_skin__outside_ellipse_below_line""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,3,0,189,0.4621026894865526,1,[],"[""preg_glucose__below_both""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,8,0,148,0.36185819070904646,1,[],"[""glucose_bp__below_both""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,25,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,36,0,61,0.1491442542787286,1,[],"[""preg_insulin__I_lt_80""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,55,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,11,1,128,0.31295843520782396,2,"[3, 8]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,18,1,91,0.22249388753056235,2,"[2, 3]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,22,1,83,0.20293398533007334,2,"[2, 8]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,45,1,50,0.12224938875305623,2,"[3, 36]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,48,1,48,0.11735941320293398,2,"[8, 36]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,61,1,40,0.097799511002445,2,"[8, 25]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,65,1,37,0.09046454767726161,2,"[3, 25]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,68,1,34,0.08312958435207823,2,"[25, 55]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,80,1,28,0.06845965770171149,2,"[2, 25]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,89,1,25,0.061124694376528114,2,"[8, 55]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,99,1,21,0.05134474327628362,2,"[3, 55]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,110,1,18,0.044009779951100246,2,"[25, 36]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,130,1,14,0.034229828850855744,2,"[36, 55]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,27,2,72,0.17603911980440098,3,"[11, 18, 22]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,56,2,43,0.10513447432762836,3,"[11, 45, 48]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,75,2,32,0.07823960880195599,3,"[11, 61, 65]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,97,2,22,0.05378973105134474,3,"[61, 68, 89]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,109,2,18,0.044009779951100246,3,"[11, 89, 99]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,114,2,17,0.04156479217603912,3,"[65, 68, 99]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,115,2,17,0.04156479217603912,3,"[48, 61, 110]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,118,2,17,0.04156479217603912,3,"[18, 65, 80]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,137,2,12,0.029339853300733496,3,"[48, 89, 130]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,138,2,12,0.029339853300733496,3,"[45, 99, 130]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,148,2,10,0.02444987775061125,3,"[68, 110, 130]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,119,3,16,0.039119804400977995,4,"[56, 75, 115]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,125,3,15,0.03667481662591687,4,"[75, 97, 109, 114]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,129,3,15,0.03667481662591687,4,"[27, 75, 118]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__AND,AND,143,3,11,0.02689486552567237,4,"[56, 109, 137, 138]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,1,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,2,0,53,0.1295843520782396,1,[],"[""glucose_bp__above_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,4,0,61,0.1491442542787286,1,[],"[""preg_insulin__I_lt_80""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,6,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,25,0,148,0.36185819070904646,1,[],"[""glucose_bp__below_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,45,0,189,0.4621026894865526,1,[],"[""preg_glucose__below_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,7,1,87,0.21271393643031786,2,"[1, 6]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,8,1,90,0.2200488997555012,2,"[1, 4]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,29,1,161,0.39364303178484106,2,"[4, 25]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,33,1,166,0.4058679706601467,2,"[1, 25]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,67,1,211,0.5158924205378973,2,"[1, 45]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,16,2,126,0.3080684596577017,3,"[7, 8]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,39,2,177,0.43276283618581907,3,"[8, 29, 33]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,50,2,192,0.46943765281173594,3,"[7, 33]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,97,2,235,0.5745721271393643,3,"[7, 67]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N15__OR,OR,61,3,203,0.4963325183374083,4,"[16, 39, 50]",[],True

@@ -1,0 +1,6 @@
+﻿output_position,branch,concept_id,extent_size_discovery,n_class0_in_extent,n_class1_in_extent,initial_output_weight_class0,initial_output_weight_class1,intent_attributes_json
+0,AND,15,10,3,7,0.3,0.7,"[""preg_glucose__above_both"", ""preg_bmi__outside_rectangle""]"
+1,AND,28,6,2,4,0.3333333333333333,0.6666666666666666,"[""preg_glucose__above_both"", ""preg_bmi__outside_rectangle"", ""glucose_bp__above_both""]"
+2,AND,19,9,8,1,0.8888888888888888,0.1111111111111111,"[""preg_bmi__inside_rectangle""]"
+3,AND,14,11,3,8,0.2727272727272727,0.7272727272727273,"[""preg_glucose__between""]"
+4,AND,3,19,14,5,0.7368421052631579,0.2631578947368421,"[""preg_glucose__below_both""]"

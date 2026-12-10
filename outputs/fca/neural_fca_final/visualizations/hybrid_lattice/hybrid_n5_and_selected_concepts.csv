@@ -1,0 +1,6 @@
+﻿branch,node,rank,concept_id,extent_size_on_full_train,intent_size,target_variance,class1_share_in_extent,intent_attributes
+AND,A01,1,60,64,2,0.0,0.0,"preg_bmi__inside_rectangle, glucose_bp__below_both"
+AND,A02,2,70,52,3,0.0,0.0,"preg_glucose__below_both, preg_bmi__inside_rectangle, glucose_bp__below_both"
+AND,A03,3,82,43,2,0.0,0.0,"preg_skin__inside_ellipse, glucose_bp__below_both"
+AND,A04,4,88,39,3,0.0,0.0,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle, glucose_bp__below_both"
+AND,A05,5,104,32,3,0.0,0.0,"preg_glucose__below_both, preg_skin__inside_ellipse, glucose_bp__below_both"

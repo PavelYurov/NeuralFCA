@@ -1,0 +1,7 @@
+﻿representation,split,n_objects,mean_concepts_per_object,median_concepts_per_object,p90_concepts_per_object,max_concepts_per_object,objects_with_no_active_concept,share_objects_with_no_active_concept
+AND,Discovery,40,12.725,13.0,21.300000000000004,25,0,0.0
+AND,Selection,287,12.226480836236934,11.0,24.0,25,0,0.0
+AND,Evaluation,287,11.515679442508711,10.0,21.0,25,0,0.0
+OR,Discovery,40,312.65,328.5,388.4,398,0,0.0
+OR,Selection,287,326.8432055749129,356.0,416.0,440,0,0.0
+OR,Evaluation,287,320.42508710801394,356.0,413.60000000000014,444,0,0.0

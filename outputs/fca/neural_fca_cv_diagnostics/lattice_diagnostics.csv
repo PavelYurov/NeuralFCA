@@ -1,0 +1,4 @@
+﻿fold,branch,L_max,n_objects,n_concepts,n_cover_edges,build_seconds,cache_hit
+1,AND,,409,218,645,0.25472450000006575,True
+1,OR,500.0,409,466,1587,83.92203149999978,True
+1,OR,750.0,409,700,2583,485.57253839999976,False

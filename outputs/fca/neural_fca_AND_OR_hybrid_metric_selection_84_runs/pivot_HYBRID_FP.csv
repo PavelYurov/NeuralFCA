@@ -1,0 +1,9 @@
+﻿selection_metric_AND,selection_metric_OR,V1_conditional_full,V2_random_masked,V3_conditional_masked,V4_random_full,V5_support_full,V6_unit_full
+combined_rank,combined_rank,30,54,28,54,50,11
+combined_rank,low_variance,30,49,29,49,50,71
+delta_stability,combined_rank,30,30,30,30,30,30
+delta_stability,low_variance,30,49,30,49,30,30
+low_variance,combined_rank,45,11,45,11,48,45
+low_variance,low_variance,47,45,44,45,48,44
+round_robin,combined_rank,28,9,28,9,9,45
+round_robin,low_variance,25,10,28,10,9,43

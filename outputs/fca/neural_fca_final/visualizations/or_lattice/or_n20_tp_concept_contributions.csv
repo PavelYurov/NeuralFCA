@@ -1,0 +1,21 @@
+﻿node,concept_id,intent_attributes,extent_size_on_full_train,formal_OR_extent_member,neuron_activation_ReLU,class1_minus_class0_logit_contribution,direction
+C01,7,preg_bmi__inside_rectangle,111,False,0.0,-0.0,approximately neutral
+C02,1,preg_skin__inside_ellipse,65,False,0.0,-0.0,approximately neutral
+C03,4,preg_insulin__I_lt_80,89,False,0.0,-0.0,approximately neutral
+C04,9,"preg_skin__inside_ellipse, preg_insulin__I_lt_80",130,False,0.0,-0.0,approximately neutral
+C05,8,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle",123,False,0.0,-0.0,approximately neutral
+C06,19,"preg_skin__inside_ellipse, preg_insulin__I_lt_80, preg_bmi__inside_rectangle",178,False,0.0,-0.0,approximately neutral
+C07,40,glucose_bp__below_both,232,False,0.0,-0.0,approximately neutral
+C08,47,"preg_insulin__I_lt_80, glucose_bp__below_both",251,False,0.0,-0.0,approximately neutral
+C09,3,glucose_bp__above_both,79,True,0.0,0.0,approximately neutral
+C10,63,"preg_bmi__inside_rectangle, glucose_bp__below_both",279,False,0.0,-0.0,approximately neutral
+C11,57,"preg_skin__inside_ellipse, preg_insulin__I_lt_80, glucose_bp__below_both",269,False,0.0,-0.0,approximately neutral
+C12,49,"preg_skin__inside_ellipse, glucose_bp__below_both",254,False,0.0,-0.0,approximately neutral
+C13,75,"preg_skin__inside_ellipse, preg_insulin__I_lt_80, preg_bmi__inside_rectangle, glucose_bp__below_both",301,False,0.0,-0.0,approximately neutral
+C14,69,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle, glucose_bp__below_both",287,False,0.0,-0.0,approximately neutral
+C15,5,preg_glucose__above_both,100,True,0.0,0.0,approximately neutral
+C16,122,"preg_glucose__below_both, preg_bmi__inside_rectangle",348,False,0.0,-0.0,approximately neutral
+C17,138,"preg_glucose__below_both, preg_skin__inside_ellipse, preg_bmi__inside_rectangle",356,False,0.0,-0.0,approximately neutral
+C18,99,"preg_glucose__below_both, preg_skin__inside_ellipse",325,False,0.0,-0.0,approximately neutral
+C19,72,preg_glucose__below_both,295,False,0.0,-0.0,approximately neutral
+C20,160,"preg_glucose__below_both, preg_skin__inside_ellipse, preg_insulin__I_lt_80, preg_bmi__inside_rectangle",368,False,0.0,-0.0,approximately neutral

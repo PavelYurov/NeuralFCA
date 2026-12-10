@@ -1,0 +1,30 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,1,0,1,0.025,1,[],"[""preg_insulin__I_lt_80""]",False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,2,0,4,0.1,1,[],"[""preg_skin__inside_ellipse""]",False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,3,0,5,0.125,1,[],"[""preg_skin__outside_ellipse_above_line""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,6,0,6,0.15,1,[],"[""glucose_bp__above_both""]",False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,14,0,11,0.275,1,[],"[""preg_glucose__between""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,4,1,5,0.125,2,"[1, 2]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,5,1,6,0.15,2,"[1, 3]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,7,1,7,0.175,2,"[1, 6]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,8,1,9,0.225,2,[2],"[""preg_bmi__inside_rectangle""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,12,1,10,0.25,2,[6],"[""preg_glucose__above_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,15,1,11,0.275,2,"[3, 6]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,18,1,12,0.3,2,"[1, 14]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,23,1,14,0.35,2,[2],"[""glucose_bp__below_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,31,1,16,0.4,2,"[3, 14]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,40,1,17,0.425,2,"[6, 14]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,10,2,10,0.25,3,"[4, 8]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,19,2,12,0.3,3,"[12, 15]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,20,2,12,0.3,3,"[5, 7, 15]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,26,2,15,0.375,3,"[4, 23]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,37,2,17,0.425,3,"[8, 23]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,38,2,17,0.425,3,"[5, 18, 31]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,45,2,18,0.45,3,"[7, 18, 40]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,48,2,19,0.475,3,[4],"[""preg_glucose__below_both""]",True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,69,2,21,0.525,3,"[12, 40]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,79,2,22,0.55,3,"[15, 31, 40]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,43,3,18,0.45,4,"[10, 26, 37]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,62,3,21,0.525,4,"[10, 48]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,95,3,23,0.575,4,"[19, 69, 79]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch__OR,OR,96,3,23,0.575,4,"[20, 38, 45, 79]",[],True

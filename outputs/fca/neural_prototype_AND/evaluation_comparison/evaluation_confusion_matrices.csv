@@ -1,0 +1,11 @@
+﻿run_id,TN,FP,FN,TP
+A_all_nontrivial,147,43,33,64
+B_delta_top25,181,9,54,43
+C1_BLees_top25,153,37,40,57
+C2_BLeeJ_top25,156,34,39,58
+D_Lift_top25,182,8,54,43
+E1_variance_high_top25,178,12,53,44
+E2_variance_low_top25,160,30,39,58
+F_combined_rank_top25,180,10,53,44
+G_round_robin_top25,157,33,39,58
+H_raw_13_binary_baseline,151,39,32,65

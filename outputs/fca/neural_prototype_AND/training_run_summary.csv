@@ -1,0 +1,11 @@
+﻿run_id,feature_mode,n_input_features,n_selected_concepts,best_epoch,epochs_ran,best_internal_validation_loss,evaluation_predictions,model
+A_all_nontrivial,concept,66,66,26,51,0.4498472511768341,outputs\fca\neural_prototype_AND\predictions\A_all_nontrivial_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\A_all_nontrivial.pt
+B_delta_top25,concept,25,25,71,96,0.44040045142173767,outputs\fca\neural_prototype_AND\predictions\B_delta_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\B_delta_top25.pt
+C1_BLees_top25,concept,25,25,48,73,0.4326082766056061,outputs\fca\neural_prototype_AND\predictions\C1_BLees_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\C1_BLees_top25.pt
+C2_BLeeJ_top25,concept,25,25,49,74,0.4353378415107727,outputs\fca\neural_prototype_AND\predictions\C2_BLeeJ_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\C2_BLeeJ_top25.pt
+D_Lift_top25,concept,25,25,62,87,0.45071083307266235,outputs\fca\neural_prototype_AND\predictions\D_Lift_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\D_Lift_top25.pt
+E1_variance_high_top25,concept,25,25,78,103,0.45855438709259033,outputs\fca\neural_prototype_AND\predictions\E1_variance_high_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\E1_variance_high_top25.pt
+E2_variance_low_top25,concept,25,25,69,94,0.45193353295326233,outputs\fca\neural_prototype_AND\predictions\E2_variance_low_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\E2_variance_low_top25.pt
+F_combined_rank_top25,concept,25,25,43,68,0.44098612666130066,outputs\fca\neural_prototype_AND\predictions\F_combined_rank_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\F_combined_rank_top25.pt
+G_round_robin_top25,concept,25,25,48,73,0.43645864725112915,outputs\fca\neural_prototype_AND\predictions\G_round_robin_top25_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\G_round_robin_top25.pt
+H_raw_13_binary_baseline,raw,13,0,69,94,0.40635576844215393,outputs\fca\neural_prototype_AND\predictions\H_raw_13_binary_baseline_evaluation_predictions.csv,outputs\fca\neural_prototype_AND\models\H_raw_13_binary_baseline.pt

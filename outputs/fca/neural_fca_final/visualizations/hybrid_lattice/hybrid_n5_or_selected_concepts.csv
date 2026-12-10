@@ -1,0 +1,6 @@
+﻿branch,node,rank,concept_id,extent_size_on_full_train,intent_size,target_variance,class1_share_in_extent,intent_attributes
+OR,O01,1,7,111,1,0.0668776884993101,0.072072072072072,preg_bmi__inside_rectangle
+OR,O02,2,1,65,1,0.0710059171597633,0.0769230769230769,preg_skin__inside_ellipse
+OR,O03,3,4,89,1,0.0724655977780583,0.0786516853932584,preg_insulin__I_lt_80
+OR,O04,4,9,130,2,0.0774556213017751,0.0846153846153846,"preg_skin__inside_ellipse, preg_insulin__I_lt_80"
+OR,O05,5,8,123,2,0.0814330094520457,0.089430894308943,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle"

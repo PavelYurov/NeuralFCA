@@ -1,0 +1,39 @@
+﻿branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR,1,0,1,0.025,1,[],"[""preg_insulin__I_lt_80""]",False
+OR,2,0,4,0.1,1,[],"[""preg_skin__inside_ellipse""]",False
+OR,3,0,5,0.125,1,[],"[""preg_skin__outside_ellipse_above_line""]",False
+OR,6,0,6,0.15,1,[],"[""glucose_bp__above_both""]",False
+OR,14,0,11,0.275,1,[],"[""preg_glucose__between""]",True
+OR,36,0,16,0.4,1,[],"[""preg_insulin__I_ge_80""]",True
+OR,4,1,5,0.125,2,"[1, 2]",[],False
+OR,5,1,6,0.15,2,"[1, 3]",[],False
+OR,7,1,7,0.175,2,"[1, 6]",[],False
+OR,12,1,10,0.25,2,[6],"[""preg_glucose__above_both""]",False
+OR,13,1,10,0.25,2,"[2, 6]",[],False
+OR,15,1,11,0.275,2,"[3, 6]",[],False
+OR,18,1,12,0.3,2,"[1, 14]",[],False
+OR,23,1,14,0.35,2,[2],"[""glucose_bp__below_both""]",True
+OR,27,1,15,0.375,2,"[2, 14]",[],False
+OR,40,1,17,0.425,2,"[6, 14]",[],False
+OR,41,1,17,0.425,2,"[1, 36]",[],False
+OR,47,1,18,0.45,2,[1],"[""preg_skin__outside_ellipse_below_line""]",True
+OR,55,1,20,0.5,2,[1],"[""glucose_bp__between""]",True
+OR,82,1,22,0.55,2,"[14, 36]",[],True
+OR,16,2,11,0.275,3,"[7, 12]",[],False
+OR,17,2,11,0.275,3,"[4, 7, 13]",[],False
+OR,19,2,12,0.3,3,"[12, 15]",[],False
+OR,20,2,12,0.3,3,"[5, 7, 15]",[],False
+OR,48,2,19,0.475,3,[4],"[""preg_glucose__below_both""]",True
+OR,58,2,20,0.5,3,"[13, 23]",[],True
+OR,70,2,21,0.525,3,"[13, 27, 40]",[],False
+OR,72,2,21,0.525,3,"[18, 47]",[],False
+OR,77,2,22,0.55,3,"[18, 55]",[],False
+OR,93,2,23,0.575,3,"[23, 27]",[],True
+OR,98,2,23,0.575,3,"[18, 41, 82]",[],False
+OR,21,3,13,0.325,4,"[16, 19, 20]",[],False
+OR,125,3,25,0.625,4,"[17, 48]",[],True
+OR,149,3,26,0.65,4,"[16, 55]",[],True
+OR,223,3,29,0.725,4,"[58, 70, 93]",[],True
+OR,232,3,29,0.725,4,"[72, 77]",[],True
+OR,261,3,30,0.75,4,"[77, 98]",[],True
+OR,285,4,31,0.775,5,[21],"[""preg_bmi__outside_rectangle""]",True

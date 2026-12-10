@@ -1,0 +1,23 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR_Lmax750_LowVariance_N20__OR,OR,1,0,44,0.10757946210268948,1,[],"[""preg_skin__inside_ellipse""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,3,0,52,0.1271393643031785,1,[],"[""glucose_bp__above_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,4,0,57,0.1393643031784841,1,[],"[""preg_insulin__I_lt_80""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,5,0,71,0.17359413202933985,1,[],"[""preg_glucose__above_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,6,0,72,0.17603911980440098,1,[],"[""preg_bmi__inside_rectangle""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,38,0,162,0.3960880195599022,1,[],"[""glucose_bp__below_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,66,0,202,0.4938875305623472,1,[],"[""preg_glucose__below_both""]",False
+OR_Lmax750_LowVariance_N20__OR,OR,7,1,76,0.18581907090464547,2,"[3, 5]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,8,1,79,0.19315403422982885,2,"[1, 6]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,9,1,84,0.20537897310513448,2,"[1, 4]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,45,1,175,0.4278728606356968,2,"[4, 38]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,47,1,177,0.43276283618581907,2,"[1, 38]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,58,1,192,0.46943765281173594,2,"[6, 38]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,78,1,213,0.5207823960880196,2,"[4, 66]",[],False
+OR_Lmax750_LowVariance_N20__OR,OR,90,1,222,0.5427872860635696,2,"[1, 66]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,118,1,236,0.5770171149144254,2,"[6, 66]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,17,2,114,0.2787286063569682,3,"[8, 9]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,56,2,186,0.4547677261613692,3,"[9, 45, 47]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,62,2,197,0.48166259168704156,3,"[8, 47, 58]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,105,2,230,0.5623471882640587,3,"[9, 78, 90]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,131,2,241,0.589242053789731,3,"[8, 90, 118]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,69,3,205,0.5012224938875306,4,"[17, 56, 62]",[],True

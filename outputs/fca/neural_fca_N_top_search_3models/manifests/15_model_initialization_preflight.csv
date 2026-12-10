@@ -1,0 +1,16 @@
+﻿config_key,model_family,N_per_branch,N_total_outputs,n_graph_nodes,n_concept_edges,n_trainable_parameters
+AND_only__combined_rank__N05,AND_only,5,5,6,2,26
+OR_only__low_variance__N05,OR_only,5,5,8,7,32
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch,HYBRID,5,10,22,27,81
+AND_only__combined_rank__N10,AND_only,10,10,13,11,55
+OR_only__low_variance__N10,OR_only,10,10,15,18,63
+HYBRID__AND_low_variance__OR_low_variance__N10_per_branch,HYBRID,10,20,39,56,152
+AND_only__combined_rank__N15,AND_only,15,15,22,26,91
+OR_only__low_variance__N15,OR_only,15,15,20,28,89
+HYBRID__AND_low_variance__OR_low_variance__N15_per_branch,HYBRID,15,30,45,67,191
+AND_only__combined_rank__N20,AND_only,20,20,31,46,130
+OR_only__low_variance__N20,OR_only,20,20,29,52,132
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch,HYBRID,20,40,59,99,259
+AND_only__combined_rank__N25,AND_only,25,25,33,51,147
+OR_only__low_variance__N25,OR_only,25,25,38,76,175
+HYBRID__AND_low_variance__OR_low_variance__N25_per_branch,HYBRID,25,50,75,138,335

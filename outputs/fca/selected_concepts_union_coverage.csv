@@ -1,0 +1,3 @@
+target_class,selected_concepts,union_support,target_objects_total,target_objects_covered,precision_of_union,class_coverage_recall,f1_of_union,lift_of_union
+0,15,286,190,190,0.6643356643356644,1.0,0.7983193277310925,1.0034965034965035
+1,15,286,97,97,0.33916083916083917,1.0,0.5065274151436031,1.0034965034965035

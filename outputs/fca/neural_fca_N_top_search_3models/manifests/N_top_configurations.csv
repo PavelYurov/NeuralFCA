@@ -1,0 +1,16 @@
+﻿config_key,model_family,N_per_branch,N_total_outputs,selection_metric_AND,selection_metric_OR,selected_AND_ids,selected_OR_ids
+AND_only__combined_rank__N05,AND_only,5,5,combined_rank,,"[15, 28, 19, 14, 3]",[]
+OR_only__low_variance__N05,OR_only,5,5,,low_variance,[],"[4, 10, 8, 3, 31]"
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch,HYBRID,5,10,low_variance,low_variance,"[25, 27, 32, 36, 38]","[4, 10, 8, 3, 31]"
+AND_only__combined_rank__N10,AND_only,10,10,combined_rank,,"[15, 28, 19, 14, 3, 8, 40, 36, 2, 16]",[]
+OR_only__low_variance__N10,OR_only,10,10,,low_variance,[],"[4, 10, 8, 3, 31, 48, 26, 14, 15, 79]"
+HYBRID__AND_low_variance__OR_low_variance__N10_per_branch,HYBRID,10,20,low_variance,low_variance,"[25, 27, 32, 36, 38, 19, 24, 12, 31, 37]","[4, 10, 8, 3, 31, 48, 26, 14, 15, 79]"
+AND_only__combined_rank__N15,AND_only,15,15,combined_rank,,"[15, 28, 19, 14, 3, 8, 40, 36, 2, 16, 27, 34, 21, 12, 18]",[]
+OR_only__low_variance__N15,OR_only,15,15,,low_variance,[],"[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37]"
+HYBRID__AND_low_variance__OR_low_variance__N15_per_branch,HYBRID,15,30,low_variance,low_variance,"[25, 27, 32, 36, 38, 19, 24, 12, 31, 37, 40, 16, 20, 21, 3]","[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37]"
+AND_only__combined_rank__N20,AND_only,20,20,combined_rank,,"[15, 28, 19, 14, 3, 8, 40, 36, 2, 16, 27, 34, 21, 12, 18, 25, 20, 38, 37, 17]",[]
+OR_only__low_variance__N20,OR_only,20,20,,low_variance,[],"[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37, 38, 40, 12, 95, 96]"
+HYBRID__AND_low_variance__OR_low_variance__N20_per_branch,HYBRID,20,40,low_variance,low_variance,"[25, 27, 32, 36, 38, 19, 24, 12, 31, 37, 40, 16, 20, 21, 3, 14, 8, 23, 15, 17]","[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37, 38, 40, 12, 95, 96]"
+AND_only__combined_rank__N25,AND_only,25,25,combined_rank,,"[15, 28, 19, 14, 3, 8, 40, 36, 2, 16, 27, 34, 21, 12, 18, 25, 20, 38, 37, 17, 23, 33, 1, 11, 4]",[]
+OR_only__low_variance__N25,OR_only,25,25,,low_variance,[],"[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37, 38, 40, 12, 95, 96, 34, 80, 45, 114, 63]"
+HYBRID__AND_low_variance__OR_low_variance__N25_per_branch,HYBRID,25,50,low_variance,low_variance,"[25, 27, 32, 36, 38, 19, 24, 12, 31, 37, 40, 16, 20, 21, 3, 14, 8, 23, 15, 17, 28, 29, 30, 33, 34]","[4, 10, 8, 3, 31, 48, 26, 14, 15, 79, 43, 62, 69, 23, 37, 38, 40, 12, 95, 96, 34, 80, 45, 114, 63]"

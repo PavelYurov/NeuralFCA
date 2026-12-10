@@ -1,0 +1,25 @@
+{
+  "dataset": "Pima Indians Diabetes",
+  "random_state": 42,
+  "objects": 40,
+  "attributes": 13,
+  "n_concepts": 452,
+  "algorithm": "CbO",
+  "is_monotone": true,
+  "n_per_class": 20,
+  "selected_rules": [
+    "preg_glucose",
+    "preg_skin",
+    "preg_insulin",
+    "preg_bmi",
+    "glucose_bp"
+  ],
+  "min_support": 5,
+  "max_support_rate": 0.95,
+  "alpha": 0.5,
+  "max_concepts_per_class": 15,
+  "selected_concepts": 2,
+  "target_in_formal_context": false,
+  "scoring_target": "Outcome",
+  "extent_semantics": "Logical OR over attributes in intent"
+}

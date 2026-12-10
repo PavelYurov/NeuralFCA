@@ -1,0 +1,5 @@
+﻿case,source_row_index,y_true,prediction,probability_class_1,n_formal_OR_members_among_selected_20,n_positive_neural_activations,sum_class1_minus_class0_contributions
+TP,13,1,1,0.5884374380111694,2,0,0.0
+TN,672,0,0,0.16851906478405,15,12,-1.953669123351574
+FP,700,0,1,0.5884374380111694,0,0,0.0
+FN,722,1,0,0.2258504033088684,9,8,-1.5894018672406673

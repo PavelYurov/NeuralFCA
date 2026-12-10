@@ -1,0 +1,11 @@
+﻿branch,node,concept_id,intent_attributes,extent_size_on_full_train,formal_extent_member,neuron_activation_ReLU,class1_minus_class0_logit_contribution,direction
+AND,A02,70,"preg_glucose__below_both, preg_bmi__inside_rectangle, glucose_bp__below_both",52,False,0.6014721393585205,-0.7601940035820007,supports class 0
+OR,O03,4,preg_insulin__I_lt_80,89,True,0.5234940052032471,-0.7297278046607971,supports class 0
+OR,O04,9,"preg_skin__inside_ellipse, preg_insulin__I_lt_80",130,True,0.48737311363220215,-0.6508801579475403,supports class 0
+AND,A05,104,"preg_glucose__below_both, preg_skin__inside_ellipse, glucose_bp__below_both",32,False,0.49187856912612915,-0.6415626406669617,supports class 0
+AND,A01,60,"preg_bmi__inside_rectangle, glucose_bp__below_both",64,False,0.0,-0.0,approximately neutral
+AND,A03,82,"preg_skin__inside_ellipse, glucose_bp__below_both",43,False,0.0,-0.0,approximately neutral
+OR,O01,7,preg_bmi__inside_rectangle,111,False,0.0,-0.0,approximately neutral
+AND,A04,88,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle, glucose_bp__below_both",39,False,0.0,-0.0,approximately neutral
+OR,O02,1,preg_skin__inside_ellipse,65,False,0.0,-0.0,approximately neutral
+OR,O05,8,"preg_skin__inside_ellipse, preg_bmi__inside_rectangle",123,False,0.0,-0.0,approximately neutral

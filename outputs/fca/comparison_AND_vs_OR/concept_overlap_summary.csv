@@ -1,0 +1,4 @@
+﻿comparison,shared_count,AND_unique,OR_unique
+same exact extents,15,68,452
+same exact intents,4,68,452
+"same exact (extent, intent) pairs",2,68,452

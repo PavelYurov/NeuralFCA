@@ -1,0 +1,19 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,3,0,295,0.4804560260586319,1,[],"[""preg_glucose__below_both""]",False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,7,0,232,0.3778501628664495,1,[],"[""glucose_bp__below_both""]",False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,28,0,111,0.18078175895765472,1,[],"[""preg_bmi__inside_rectangle""]",False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,57,0,65,0.10586319218241043,1,[],"[""preg_skin__inside_ellipse""]",False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,11,1,202,0.3289902280130293,2,"[3, 7]",[],False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,60,1,64,0.10423452768729642,2,"[7, 28]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,64,1,58,0.09446254071661238,2,"[3, 28]",[],False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,69,1,53,0.08631921824104234,2,"[28, 57]",[],False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,82,1,43,0.07003257328990228,2,"[7, 57]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,98,1,35,0.057003257328990226,2,"[3, 57]",[],False
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,70,2,52,0.08469055374592833,3,"[11, 60, 64]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,88,2,39,0.06351791530944625,3,"[60, 69, 82]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__AND,AND,104,2,32,0.05211726384364821,3,"[11, 82, 98]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__OR,OR,1,0,65,0.10586319218241043,1,[],"[""preg_skin__inside_ellipse""]",True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__OR,OR,4,0,89,0.1449511400651466,1,[],"[""preg_insulin__I_lt_80""]",True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__OR,OR,7,0,111,0.18078175895765472,1,[],"[""preg_bmi__inside_rectangle""]",True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__OR,OR,8,1,123,0.2003257328990228,2,"[1, 7]",[],True
+HYBRID_AND_OR_Lmax750_LowVariance_N5__OR,OR,9,1,130,0.21172638436482086,2,"[1, 4]",[],True

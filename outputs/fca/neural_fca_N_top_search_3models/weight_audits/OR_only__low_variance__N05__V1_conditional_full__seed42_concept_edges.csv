@@ -1,0 +1,8 @@
+﻿branch,source_concept_id,target_concept_id,source_node_key,target_node_key,edge_init,initial_weight,edge_position_in_linear,n_attributes_before_edge_inputs,weight_final,weight_initial
+OR,1,4,OR__0001,OR__0004,conditional_ratio,0.20000000298023224,0,0,0.592373788356781,0.20000000298023224
+OR,2,4,OR__0002,OR__0004,conditional_ratio,0.800000011920929,1,0,0.7998798489570618,0.800000011920929
+OR,2,8,OR__0002,OR__0008,conditional_ratio,0.4444444477558136,1,1,0.44438436627388,0.4444444477558136
+OR,3,31,OR__0003,OR__0031,conditional_ratio,0.3125,0,0,0.3124699592590332,0.3125
+OR,14,31,OR__0014,OR__0031,conditional_ratio,0.6875,1,0,0.6874399185180664,0.6875
+OR,4,10,OR__0004,OR__0010,conditional_ratio,0.5,0,0,0.8591170907020569,0.5
+OR,8,10,OR__0008,OR__0010,conditional_ratio,0.8999999761581421,1,0,1.1949487924575806,0.8999999761581421

@@ -1,0 +1,11 @@
+﻿branch,rank,concept_id,extent_size_lattice_sample,intent_size,intent_attributes_json
+AND,1,54,46,2,"[""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+AND,2,68,36,3,"[""preg_glucose__below_both"", ""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+AND,3,71,32,2,"[""preg_skin__inside_ellipse"", ""glucose_bp__below_both""]"
+AND,4,80,29,3,"[""preg_skin__inside_ellipse"", ""preg_bmi__inside_rectangle"", ""glucose_bp__below_both""]"
+AND,5,90,25,2,"[""preg_glucose__below_both"", ""preg_skin__inside_ellipse""]"
+OR,1,1,43,1,"[""preg_skin__inside_ellipse""]"
+OR,2,4,60,1,"[""preg_insulin__I_lt_80""]"
+OR,3,6,72,1,"[""preg_bmi__inside_rectangle""]"
+OR,4,8,86,2,"[""preg_skin__inside_ellipse"", ""preg_insulin__I_lt_80""]"
+OR,5,7,80,2,"[""preg_skin__inside_ellipse"", ""preg_bmi__inside_rectangle""]"

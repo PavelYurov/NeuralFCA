@@ -1,0 +1,97 @@
+﻿structure,metric,contrast,left_variant,right_variant,left_value,right_value,left_minus_right
+AND_only,balanced_accuracy,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.7045577862181226,0.6763700488334238,0.02818773738469882
+AND_only,balanced_accuracy,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.6738469886055345,0.6595767769940315,0.014270211611502992
+AND_only,balanced_accuracy,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.7045577862181226,0.6738469886055345,0.030710797612588103
+AND_only,balanced_accuracy,"Mask effect, random edges",V4_random_full,V2_random_masked,0.6763700488334238,0.6595767769940315,0.016793271839392276
+AND_only,balanced_accuracy,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.6738469886055345,0.7045577862181226,-0.030710797612588103
+AND_only,balanced_accuracy,"Support vs random, full output",V5_support_full,V4_random_full,0.6738469886055345,0.6763700488334238,-0.0025230602278892844
+AND_only,balanced_accuracy,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.7045577862181226,0.7045577862181226,0.0
+AND_only,balanced_accuracy,"Unit vs random, full output",V6_unit_full,V4_random_full,0.7045577862181226,0.6763700488334238,0.02818773738469882
+AND_only,recall_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.5670103092783505,0.4948453608247423,0.07216494845360821
+AND_only,recall_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.4845360824742268,0.3402061855670103,0.14432989690721648
+AND_only,recall_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.5670103092783505,0.4845360824742268,0.0824742268041237
+AND_only,recall_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.4948453608247423,0.3402061855670103,0.15463917525773196
+AND_only,recall_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.4845360824742268,0.5670103092783505,-0.0824742268041237
+AND_only,recall_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.4845360824742268,0.4948453608247423,-0.010309278350515483
+AND_only,recall_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.5670103092783505,0.5670103092783505,0.0
+AND_only,recall_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.5670103092783505,0.4948453608247423,0.07216494845360821
+AND_only,f1_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.6043956043956044,0.5581395348837209,0.046256069511883435
+AND_only,f1_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.5529411764705883,0.4925373134328358,0.06040386303775247
+AND_only,f1_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.6043956043956044,0.5529411764705883,0.05145442792501609
+AND_only,f1_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.5581395348837209,0.4925373134328358,0.06560222145088512
+AND_only,f1_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.5529411764705883,0.6043956043956044,-0.05145442792501609
+AND_only,f1_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.5529411764705883,0.5581395348837209,-0.005198358413132653
+AND_only,f1_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.6043956043956044,0.6043956043956044,0.0
+AND_only,f1_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.6043956043956044,0.5581395348837209,0.046256069511883435
+AND_only,specificity,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.8421052631578947,0.8578947368421053,-0.015789473684210575
+AND_only,specificity,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.8631578947368421,0.9789473684210527,-0.11578947368421055
+AND_only,specificity,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.8421052631578947,0.8631578947368421,-0.021052631578947434
+AND_only,specificity,"Mask effect, random edges",V4_random_full,V2_random_masked,0.8578947368421053,0.9789473684210527,-0.12105263157894741
+AND_only,specificity,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.8631578947368421,0.8421052631578947,0.021052631578947434
+AND_only,specificity,"Support vs random, full output",V5_support_full,V4_random_full,0.8631578947368421,0.8578947368421053,0.0052631578947368585
+AND_only,specificity,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.8421052631578947,0.8421052631578947,0.0
+AND_only,specificity,"Unit vs random, full output",V6_unit_full,V4_random_full,0.8421052631578947,0.8578947368421053,-0.015789473684210575
+OR_only,balanced_accuracy,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.6970971242539339,0.6878730330982095,0.009224091155724423
+OR_only,balanced_accuracy,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.48084644601193705,0.6698860553445469,-0.18903960933260988
+OR_only,balanced_accuracy,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.6970971242539339,0.48084644601193705,0.21625067824199684
+OR_only,balanced_accuracy,"Mask effect, random edges",V4_random_full,V2_random_masked,0.6878730330982095,0.6698860553445469,0.017986977753662536
+OR_only,balanced_accuracy,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.6970971242539339,0.6970971242539339,0.0
+OR_only,balanced_accuracy,"Support vs random, full output",V5_support_full,V4_random_full,0.6970971242539339,0.6878730330982095,0.009224091155724423
+OR_only,balanced_accuracy,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.6878730330982095,0.6970971242539339,-0.009224091155724423
+OR_only,balanced_accuracy,"Unit vs random, full output",V6_unit_full,V4_random_full,0.6878730330982095,0.6878730330982095,0.0
+OR_only,recall_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.5257731958762887,0.4020618556701031,0.12371134020618557
+OR_only,recall_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.31958762886597936,0.36082474226804123,-0.041237113402061876
+OR_only,recall_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.5257731958762887,0.31958762886597936,0.20618556701030932
+OR_only,recall_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.4020618556701031,0.36082474226804123,0.041237113402061876
+OR_only,recall_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.5257731958762887,0.5257731958762887,0.0
+OR_only,recall_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.5257731958762887,0.4020618556701031,0.12371134020618557
+OR_only,recall_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.4020618556701031,0.5257731958762887,-0.12371134020618557
+OR_only,recall_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.4020618556701031,0.4020618556701031,0.0
+OR_only,f1_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.5895953757225434,0.5531914893617021,0.03640388636084124
+OR_only,f1_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.3163265306122449,0.5147058823529411,-0.1983793517406962
+OR_only,f1_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.5895953757225434,0.3163265306122449,0.2732688451102985
+OR_only,f1_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.5531914893617021,0.5147058823529411,0.038485607008761025
+OR_only,f1_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.5895953757225434,0.5895953757225434,0.0
+OR_only,f1_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.5895953757225434,0.5531914893617021,0.03640388636084124
+OR_only,f1_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.5531914893617021,0.5895953757225434,-0.03640388636084124
+OR_only,f1_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.5531914893617021,0.5531914893617021,0.0
+OR_only,specificity,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.868421052631579,0.9736842105263158,-0.10526315789473684
+OR_only,specificity,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.6421052631578947,0.9789473684210527,-0.33684210526315794
+OR_only,specificity,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.868421052631579,0.6421052631578947,0.22631578947368425
+OR_only,specificity,"Mask effect, random edges",V4_random_full,V2_random_masked,0.9736842105263158,0.9789473684210527,-0.0052631578947368585
+OR_only,specificity,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.868421052631579,0.868421052631579,0.0
+OR_only,specificity,"Support vs random, full output",V5_support_full,V4_random_full,0.868421052631579,0.9736842105263158,-0.10526315789473684
+OR_only,specificity,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.9736842105263158,0.868421052631579,0.10526315789473684
+OR_only,specificity,"Unit vs random, full output",V6_unit_full,V4_random_full,0.9736842105263158,0.9736842105263158,0.0
+HYBRID_AND15_OR15,balanced_accuracy,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.6978567552902876,0.6878730330982095,0.009983722192078104
+HYBRID_AND15_OR15,balanced_accuracy,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.6954422137818774,0.6978567552902876,-0.0024145415084101396
+HYBRID_AND15_OR15,balanced_accuracy,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.6978567552902876,0.6954422137818774,0.0024145415084101396
+HYBRID_AND15_OR15,balanced_accuracy,"Mask effect, random edges",V4_random_full,V2_random_masked,0.6878730330982095,0.6978567552902876,-0.009983722192078104
+HYBRID_AND15_OR15,balanced_accuracy,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.7096039066739013,0.6978567552902876,0.011747151383613708
+HYBRID_AND15_OR15,balanced_accuracy,"Support vs random, full output",V5_support_full,V4_random_full,0.7096039066739013,0.6878730330982095,0.02173087357569181
+HYBRID_AND15_OR15,balanced_accuracy,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.6988605534454693,0.6978567552902876,0.001003798155181701
+HYBRID_AND15_OR15,balanced_accuracy,"Unit vs random, full output",V6_unit_full,V4_random_full,0.6988605534454693,0.6878730330982095,0.010987520347259805
+HYBRID_AND15_OR15,recall_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.4536082474226804,0.4020618556701031,0.0515463917525773
+HYBRID_AND15_OR15,recall_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.4329896907216495,0.4536082474226804,-0.02061855670103091
+HYBRID_AND15_OR15,recall_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.4536082474226804,0.4329896907216495,0.02061855670103091
+HYBRID_AND15_OR15,recall_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.4020618556701031,0.4536082474226804,-0.0515463917525773
+HYBRID_AND15_OR15,recall_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.5876288659793815,0.4536082474226804,0.13402061855670105
+HYBRID_AND15_OR15,recall_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.5876288659793815,0.4020618556701031,0.18556701030927836
+HYBRID_AND15_OR15,recall_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.6082474226804123,0.4536082474226804,0.1546391752577319
+HYBRID_AND15_OR15,recall_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.6082474226804123,0.4020618556701031,0.2061855670103092
+HYBRID_AND15_OR15,f1_class1,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.5789473684210527,0.5531914893617021,0.025755879059350506
+HYBRID_AND15_OR15,f1_class1,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.5714285714285714,0.5789473684210527,-0.007518796992481258
+HYBRID_AND15_OR15,f1_class1,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.5789473684210527,0.5714285714285714,0.007518796992481258
+HYBRID_AND15_OR15,f1_class1,"Mask effect, random edges",V4_random_full,V2_random_masked,0.5531914893617021,0.5789473684210527,-0.025755879059350506
+HYBRID_AND15_OR15,f1_class1,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.6129032258064516,0.5789473684210527,0.03395585738539897
+HYBRID_AND15_OR15,f1_class1,"Support vs random, full output",V5_support_full,V4_random_full,0.6129032258064516,0.5531914893617021,0.059711736444749475
+HYBRID_AND15_OR15,f1_class1,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.6020408163265306,0.5789473684210527,0.02309344790547796
+HYBRID_AND15_OR15,f1_class1,"Unit vs random, full output",V6_unit_full,V4_random_full,0.6020408163265306,0.5531914893617021,0.048849326964828466
+HYBRID_AND15_OR15,specificity,"Conditional vs random, full output",V1_conditional_full,V4_random_full,0.9421052631578948,0.9736842105263158,-0.03157894736842104
+HYBRID_AND15_OR15,specificity,"Conditional vs random, masked output",V3_conditional_masked,V2_random_masked,0.9578947368421052,0.9421052631578948,0.015789473684210464
+HYBRID_AND15_OR15,specificity,"Mask effect, conditional edges",V1_conditional_full,V3_conditional_masked,0.9421052631578948,0.9578947368421052,-0.015789473684210464
+HYBRID_AND15_OR15,specificity,"Mask effect, random edges",V4_random_full,V2_random_masked,0.9736842105263158,0.9421052631578948,0.03157894736842104
+HYBRID_AND15_OR15,specificity,"Support vs conditional, full output",V5_support_full,V1_conditional_full,0.8315789473684211,0.9421052631578948,-0.1105263157894737
+HYBRID_AND15_OR15,specificity,"Support vs random, full output",V5_support_full,V4_random_full,0.8315789473684211,0.9736842105263158,-0.14210526315789473
+HYBRID_AND15_OR15,specificity,"Unit vs conditional, full output",V6_unit_full,V1_conditional_full,0.7894736842105263,0.9421052631578948,-0.15263157894736845
+HYBRID_AND15_OR15,specificity,"Unit vs random, full output",V6_unit_full,V4_random_full,0.7894736842105263,0.9736842105263158,-0.1842105263157895

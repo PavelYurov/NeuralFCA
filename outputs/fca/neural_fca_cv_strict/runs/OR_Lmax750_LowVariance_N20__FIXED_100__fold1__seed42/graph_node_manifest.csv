@@ -1,0 +1,21 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR_Lmax750_LowVariance_N20__OR,OR,1,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,2,0,53,0.1295843520782396,1,[],"[""glucose_bp__above_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,4,0,61,0.1491442542787286,1,[],"[""preg_insulin__I_lt_80""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,5,0,70,0.17114914425427874,1,[],"[""preg_glucose__above_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,7,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,32,0,148,0.36185819070904646,1,[],"[""glucose_bp__below_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,63,0,189,0.4621026894865526,1,[],"[""preg_glucose__below_both""]",True
+OR_Lmax750_LowVariance_N20__OR,OR,6,1,78,0.19070904645476772,2,"[2, 5]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,8,1,87,0.21271393643031786,2,"[1, 7]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,9,1,90,0.2200488997555012,2,"[1, 4]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,40,1,161,0.39364303178484106,2,"[4, 32]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,44,1,166,0.4058679706601467,2,"[1, 32]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,59,1,186,0.4547677261613692,2,"[7, 32]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,77,1,200,0.4889975550122249,2,"[4, 63]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,92,1,211,0.5158924205378973,2,"[1, 63]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,19,2,126,0.3080684596577017,3,"[8, 9]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,51,2,177,0.43276283618581907,3,"[9, 40, 44]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,68,2,192,0.46943765281173594,3,"[8, 44, 59]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,136,2,235,0.5745721271393643,3,"[8, 92]",[],True
+OR_Lmax750_LowVariance_N20__OR,OR,84,3,203,0.4963325183374083,4,"[19, 51, 68]",[],True

@@ -1,0 +1,10 @@
+{
+  "article": "Zueva, M.M.; Kuznetsov, S.O. (2024). Interestingness Indices for Building Neural Networks Based on Concept Lattices. DOI: 10.31857/S000511792403010X",
+  "basic_level": "alpha1=cohesion; alpha2=1-mean(cohesion(upper)/cohesion(current)); alpha3=mean(cohesion(current)/cohesion(lower)). BLees uses SMC, BLeeJ uses Jaccard. Since the paper does not specify the concrete t-norm, both minimum and product are provided when components lie in [0,1].",
+  "target_entropy": "Variance of target labels within the extent, as defined in the article. Low variance indicates more class-homogeneous extents; paper-style ranking by largest index and a low-variance diagnostic are both shown.",
+  "delta_stability": "Minimum extent-size gap to an immediate lower neighbor. For OR, extent-inclusion direction is reversed, so the positive gap is calculated using the corresponding OR order.",
+  "lift_AND": "Observed joint probability of all intent attributes divided by the product of their marginal probabilities (independence expectation).",
+  "lift_OR": "Adaptation: observed probability of at least one intent attribute divided by the independent-union probability 1-product(1-p_i). Not the classical conjunction Lift from the paper.",
+  "class_lift": "Auxiliary supervised diagnostic: P(Outcome=c | concept active) / P(Outcome=c). Not the paper's attribute Lift.",
+  "data_split": "40 Discovery objects; remaining 574 training objects split 50/50 with random_state=43 and stratification, matching the prior Notebook 05 procedure. Test set is not used."
+}

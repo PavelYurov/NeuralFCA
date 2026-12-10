@@ -1,0 +1,22 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+OR_only__low_variance__N20__OR,OR,1,0,43,0.1048780487804878,1,[],"[""preg_skin__inside_ellipse""]",True
+OR_only__low_variance__N20__OR,OR,3,0,53,0.12926829268292683,1,[],"[""glucose_bp__above_both""]",True
+OR_only__low_variance__N20__OR,OR,4,0,60,0.14634146341463414,1,[],"[""preg_insulin__I_lt_80""]",True
+OR_only__low_variance__N20__OR,OR,6,0,72,0.17560975609756097,1,[],"[""preg_bmi__inside_rectangle""]",True
+OR_only__low_variance__N20__OR,OR,29,0,154,0.375609756097561,1,[],"[""glucose_bp__below_both""]",True
+OR_only__low_variance__N20__OR,OR,54,0,199,0.4853658536585366,1,[],"[""preg_glucose__below_both""]",True
+OR_only__low_variance__N20__OR,OR,7,1,80,0.1951219512195122,2,"[1, 6]",[],True
+OR_only__low_variance__N20__OR,OR,8,1,86,0.2097560975609756,2,"[1, 4]",[],True
+OR_only__low_variance__N20__OR,OR,33,1,165,0.4024390243902439,2,"[1, 29]",[],True
+OR_only__low_variance__N20__OR,OR,35,1,166,0.40487804878048783,2,"[4, 29]",[],True
+OR_only__low_variance__N20__OR,OR,63,1,211,0.5146341463414634,2,"[4, 54]",[],False
+OR_only__low_variance__N20__OR,OR,69,1,217,0.5292682926829269,2,"[1, 54]",[],True
+OR_only__low_variance__N20__OR,OR,75,1,221,0.5390243902439025,2,"[29, 54]",[],True
+OR_only__low_variance__N20__OR,OR,15,2,116,0.28292682926829266,3,"[7, 8]",[],True
+OR_only__low_variance__N20__OR,OR,40,2,175,0.4268292682926829,3,"[8, 33, 35]",[],True
+OR_only__low_variance__N20__OR,OR,44,2,185,0.45121951219512196,3,"[7, 33]",[],True
+OR_only__low_variance__N20__OR,OR,80,2,226,0.551219512195122,3,"[8, 63, 69]",[],True
+OR_only__low_variance__N20__OR,OR,100,2,236,0.5756097560975609,3,"[7, 69]",[],True
+OR_only__low_variance__N20__OR,OR,49,3,194,0.47317073170731705,4,"[15, 40, 44]",[],True
+OR_only__low_variance__N20__OR,OR,98,3,236,0.5756097560975609,4,"[40, 75, 80]",[],True
+OR_only__low_variance__N20__OR,OR,113,3,244,0.5951219512195122,4,"[15, 80, 100]",[],True

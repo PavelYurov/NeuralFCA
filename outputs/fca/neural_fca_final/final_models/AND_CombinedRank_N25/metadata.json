@@ -1,0 +1,23 @@
+{
+  "config_key": "AND_CombinedRank_N25",
+  "model_fingerprint": "099a1bab4db8681a22b93b8f593ed6dd516fb0b528fde367ee12a3fe63d561e6",
+  "training_protocol": "FIXED_100_WEIGHTED",
+  "epochs": 100,
+  "weighted_loss": true,
+  "seed": 42,
+  "n_parameters": 543,
+  "training_seconds": 39.46264510000037,
+  "model_protocol": {
+    "variant": "V1_conditional_full",
+    "edge_init": "conditional_ratio",
+    "use_output_mask": false,
+    "activation": "ReLU",
+    "dropout": 0.05,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "threshold": 0.5
+  },
+  "note": "Trained on all 614 Train objects; no Test data used in fitting or concept selection."
+}

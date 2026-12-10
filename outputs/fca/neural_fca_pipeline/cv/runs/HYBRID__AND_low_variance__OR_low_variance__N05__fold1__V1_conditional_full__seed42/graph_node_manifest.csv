@@ -1,0 +1,19 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,3,0,189,0.4621026894865526,1,[],"[""preg_glucose__below_both""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,8,0,148,0.36185819070904646,1,[],"[""glucose_bp__below_both""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,25,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,55,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,11,1,128,0.31295843520782396,2,"[3, 8]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,61,1,40,0.097799511002445,2,"[8, 25]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,65,1,37,0.09046454767726161,2,"[3, 25]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,68,1,34,0.08312958435207823,2,"[25, 55]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,89,1,25,0.061124694376528114,2,"[8, 55]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,99,1,21,0.05134474327628362,2,"[3, 55]",[],False
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,75,2,32,0.07823960880195599,3,"[11, 61, 65]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,97,2,22,0.05378973105134474,3,"[61, 68, 89]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__AND,AND,109,2,18,0.044009779951100246,3,"[11, 89, 99]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__OR,OR,1,0,43,0.10513447432762836,1,[],"[""preg_skin__inside_ellipse""]",True
+HYBRID__AND_low_variance__OR_low_variance__N05__OR,OR,4,0,61,0.1491442542787286,1,[],"[""preg_insulin__I_lt_80""]",True
+HYBRID__AND_low_variance__OR_low_variance__N05__OR,OR,6,0,78,0.19070904645476772,1,[],"[""preg_bmi__inside_rectangle""]",True
+HYBRID__AND_low_variance__OR_low_variance__N05__OR,OR,7,1,87,0.21271393643031786,2,"[1, 6]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05__OR,OR,8,1,90,0.2200488997555012,2,"[1, 4]",[],True

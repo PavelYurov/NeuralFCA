@@ -1,0 +1,9 @@
+﻿graph_config,branch,concept_id,depth,extent_size_discovery,support_discovery,intent_size,predecessor_ids_json,new_input_attributes_json,is_selected_output_concept
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,1,0,1,0.025,1,[],"[""preg_insulin__I_lt_80""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,2,0,4,0.1,1,[],"[""preg_skin__inside_ellipse""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,3,0,5,0.125,1,[],"[""preg_skin__outside_ellipse_above_line""]",True
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,14,0,11,0.275,1,[],"[""preg_glucose__between""]",False
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,4,1,5,0.125,2,"[1, 2]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,8,1,9,0.225,2,[2],"[""preg_bmi__inside_rectangle""]",True
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,31,1,16,0.4,2,"[3, 14]",[],True
+HYBRID__AND_low_variance__OR_low_variance__N05_per_branch__OR,OR,10,2,10,0.25,3,"[4, 8]",[],True

@@ -1,0 +1,5 @@
+﻿selection_metric_AND,selection_metric_OR,V1_conditional_full,V2_random_masked,V3_conditional_masked,V4_random_full,V5_support_full,V6_unit_full
+combined_rank,not_applicable,140,162,142,162,136,140
+delta_stability,not_applicable,137,159,137,159,137,159
+low_variance,not_applicable,136,160,142,140,136,140
+round_robin,not_applicable,159,140,142,140,136,158
